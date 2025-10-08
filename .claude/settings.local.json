@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(del test.py financial_reports_backup.py financial_reports.py finanacial_upgrade.py)",
+      "Bash(awk:*)",
+      "Bash(xargs rm:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
